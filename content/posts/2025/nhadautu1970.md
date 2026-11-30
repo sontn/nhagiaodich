@@ -16,6 +16,4 @@ Cách đây hơn 3 năm về trước, tôi biết anh. Anh như thiên hạ v�
 
 Xin cảm ơn.
 
-{{< youtube r1f59dGYEdc >}}
-
-{{< youtube t18V3H3Rm1U >}}
+{{< youtube iTVa5F1U7Ns >}}
